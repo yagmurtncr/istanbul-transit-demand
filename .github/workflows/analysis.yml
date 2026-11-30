@@ -4,6 +4,8 @@ name: Analysis
 # and commits reports/results.md + figures back to the repository.
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "17 5 * * 1"  # every Monday 08:17 Istanbul time, keeps the Future day screenshot current
   push:
     paths:
       - "data/aggregated/**"
